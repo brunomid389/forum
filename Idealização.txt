@@ -1,0 +1,7 @@
+Um forum para todo tipo de pessoa, onde pode-se adcionar tópicos, postar mensagens e imagens em chat geral com todos os outros membros.
+
+Deve ter quatro telas apenas:
+  Cadastro;
+  Login;
+  Forum per si;
+  Perfil.
